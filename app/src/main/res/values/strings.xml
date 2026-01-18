@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">MealOrderApp</string>
+    <string name="meal_a">MEAL A</string>
+    <string name="meal_b">MEAL B</string>
+    <string name="meal_c">MEAL C</string>
+    <string name="add_to_cart">ADD TO CART</string>
+    <string name="view_order">VIEW ORDER</string>
+
+    <string name="label_saltiness">Saltiness:</string>
+    <string name="label_spiciness">Spiciness:</string>
+    <string name="label_quantity">Quantity:</string>
+
+    <string name="dialog_success_title">Add Order</string>
+    <string name="dialog_success_msg">Please successfully added new order...</string>
+    <string name="dialog_error_title">Order Error</string>
+    <string name="dialog_error_msg">Please add at least one quantity per order...</string>
+</resources>
